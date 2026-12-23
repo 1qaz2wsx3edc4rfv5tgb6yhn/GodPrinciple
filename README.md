@@ -1,4 +1,4 @@
 # GodPrinciple
 Self-reference, self-similarity, and paradox as fundamental elements of reality
 
-see image for sample from the introduction
+2 Pillars from Ch 1 readable here free
